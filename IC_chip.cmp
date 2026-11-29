@@ -1,4 +1,4 @@
-Component Name : 74HC595D_[C5947]
+Component Name : BD9G401EFJ-ME2
 
 Part Count : 2
 
@@ -7,22 +7,15 @@ Part : U?
           Hidden Pins : 
 
 Part : U?
-     Pins - (Normal) : 16
-          O\E\           13             Input
-          RCLK           12             Input
-          SER            14             Input
-          S\R\C\L\R\     10             Input
-          SRCLK          11             Input
-          QA             15             HiZ
-          QB             1              HiZ
-          QC             2              HiZ
-          QD             3              HiZ
-          QE             4              HiZ
-          QF             5              HiZ
-          QG             6              HiZ
-          QH             7              HiZ
-          QH'            9              Output
-          VCC            16             Power
-          GND            8              Power
+     Pins - (Normal) : 9
+          VCC            8              Passive
+          EN             6              Input
+          GND            2              Passive
+          SYNC           5              Passive
+          VC             3              Passive
+          FB             4              Passive
+          LX             1              Passive
+          BST            7              Passive
+          PAD            0              Passive
           Hidden Pins : 
 

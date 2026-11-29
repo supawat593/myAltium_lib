@@ -1,6 +1,6 @@
 CSV text has been written to file : IC_chip.csv
 
-Library Component Count : 106
+Library Component Count : 108
 
 Name                Description
 ----------------------------------------------------------------------------------------------------
@@ -26,6 +26,7 @@ BD8306MUV-E2        BD8306MUV-E2 Buck-Boost Converter 1.8V to 5.5V integrated 2.
 BD9C601EFJ          
 BD9D321EFJ          IC BD9D321EFJ-E2 Buck Converter 0.765-7V 3A HTSOP-J8
 BD9G341AEFJ         IC BD9G341AEFJ-E2 REGULATOR 12-76V 3A
+BD9G401EFJ-ME2      1Ch Buck Converter,4.5V to 42V Input Voltage Range 3.5A Output Current Intergrated FET
 BD9G500EFJ          IC BD9G500EFJ-LAE2 REGULATOR 12-76V 5A
 BG96                BG96 IoT NB/Cat.M1 RF Module  Quectel
 BLUEPILL_stm32      Arduino STM32F103C8T6 ARM STM32 with Bootloader
@@ -92,6 +93,7 @@ SQ_SEN_XXX          Tilt Detect Switch SQ-SEN-XXX
 STM32F072RBT6       
 STM32F401RET6       IC MCU STM32F401RET6
 STM32F407VET6       ARM
+STM32F412RET6       
 STM32F429ZIT6       ARM Cortex-M4 32-bit MCU+FPU, 225 DMIPS, 2048 kB Flash, 256 kB Internal RAM, 114 I/Os, 144-pin LQFP, -40 to 85 degC, Tray
 SW DIP-4            DIP Switch, 4 Position, SPST
 SW-SPST             Single-Pole, Single-Throw Switch
